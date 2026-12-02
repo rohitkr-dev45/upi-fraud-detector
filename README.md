@@ -1,4 +1,5 @@
 \# Real-Time UPI Fraud Detection + Payment Screenshot Checker
+![Dashboard](screenshots/dashboard.png)
 
 
 
