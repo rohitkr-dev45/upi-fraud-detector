@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pkl
+data/
+screenshot_checker/test*.jpeg
+screenshot_checker/test*.jpg
+screenshot_checker/test*.png
